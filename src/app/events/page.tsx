@@ -2,10 +2,22 @@
 
 import { useState } from 'react'
 
-export default function EventsPage() {
-  const [selectedEvent, setSelectedEvent] = useState(null)
+interface Event {
+  id: number
+  title: string
+  date: string
+  time: string
+  location: string
+  description: string
+  type: string
+  registration: boolean
+  maxAttendees: number
+}
 
-  const upcomingEvents = [
+export default function EventsPage() {
+  const [selectedEvent, setSelectedEvent] = useState<Event | null>(null)
+
+  const upcomingEvents: Event[] = [
     {
       id: 1,
       title: "Cultural Preservation Workshop",
