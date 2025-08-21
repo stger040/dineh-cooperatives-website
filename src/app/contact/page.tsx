@@ -34,7 +34,7 @@ export default function ContactPage() {
           <div className="max-w-4xl mx-auto text-center">
             <h1 className="text-4xl font-bold mb-6">Contact Us</h1>
             <p className="text-xl leading-relaxed">
-              Get in touch with our team. We're here to help and answer your questions.
+              Get in touch with our team. We&apos;re here to help and answer your questions.
             </p>
           </div>
         </div>
