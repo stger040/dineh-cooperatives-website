@@ -12,7 +12,7 @@ export default function Navigation() {
         <div className="flex justify-between items-center py-4">
           {/* Logo */}
           <Link href="/" className="text-2xl font-bold text-brown-800">
-            Dineh Cooperatives
+            Jon D Colvin Foundation
           </Link>
 
           {/* Desktop Navigation */}

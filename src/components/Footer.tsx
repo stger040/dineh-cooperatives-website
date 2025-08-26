@@ -7,7 +7,7 @@ export default function Footer() {
         <div className="grid md:grid-cols-4 gap-8">
           {/* Organization Info */}
           <div className="md:col-span-2">
-            <h3 className="text-2xl font-bold mb-4">Dineh Cooperatives Inc.</h3>
+            <h3 className="text-2xl font-bold mb-4">Jon D Colvin Foundation</h3>
             <p className="text-gray-300 mb-4">
               Supporting Navajo students, educators, and communities through programs 
               that preserve cultural identity and expand opportunity.
@@ -50,7 +50,7 @@ export default function Footer() {
           <div>
             <h4 className="text-lg font-semibold mb-4">Contact</h4>
             <div className="space-y-2 text-gray-300">
-              <p>Email: info@dinehcooperatives.org</p>
+              <p>Email: info@jdcfoundation.org</p>
               <p>Phone: (555) 123-4567</p>
               <p>Address: Navajo Nation</p>
             </div>
@@ -64,7 +64,7 @@ export default function Footer() {
 
         {/* Bottom Bar */}
         <div className="border-t border-gray-700 mt-8 pt-8 text-center text-gray-400">
-          <p>&copy; 2024 Dineh Cooperatives Inc. All rights reserved.</p>
+          <p>&copy; 2024 Jon D Colvin Foundation. All rights reserved.</p>
         </div>
       </div>
     </footer>

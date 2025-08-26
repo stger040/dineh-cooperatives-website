@@ -5,7 +5,7 @@ export default function AboutPage() {
       <section className="bg-gradient-to-r from-brown-600 to-brown-800 text-white py-20">
         <div className="container mx-auto px-4">
           <div className="max-w-4xl mx-auto text-center">
-            <h1 className="text-4xl font-bold mb-6">About Dineh Cooperatives</h1>
+            <h1 className="text-4xl font-bold mb-6">About Jon D Colvin Foundation</h1>
             <p className="text-xl leading-relaxed">
               Supporting Navajo communities through education, cultural preservation, and economic development.
             </p>

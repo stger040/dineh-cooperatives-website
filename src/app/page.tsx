@@ -8,7 +8,7 @@ export default function HomePage() {
         <div className="container mx-auto px-4 py-20">
           <div className="max-w-4xl mx-auto text-center">
             <h1 className="text-5xl font-bold mb-6">
-              Dineh Cooperatives Inc.
+              Jon D Colvin Foundation
             </h1>
             <p className="text-xl mb-8 leading-relaxed">
               We support Navajo students, educators, and communities through programs 
