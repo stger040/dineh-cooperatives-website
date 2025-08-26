@@ -270,7 +270,7 @@ export default function GrantsPage() {
                       Contact & Support
                     </h3>
                     <ul className="space-y-2 text-gray-600">
-                      <li>• Email: grants@dinehcooperatives.org</li>
+                      <li>• Email: grants@jdcfoundation.org</li>
                       <li>• Phone: (555) 123-4567</li>
                       <li>• Office hours: Mon-Fri 9AM-5PM</li>
                       <li>• Application review: 4-6 weeks</li>

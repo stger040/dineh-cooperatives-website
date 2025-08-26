@@ -181,7 +181,7 @@ export default function DonatePage() {
                 <div className="bg-gray-50 p-4 rounded-lg">
                   <h3 className="text-lg font-semibold text-gray-800 mb-2">Tax Deduction</h3>
                   <p className="text-sm text-gray-600">
-                    Dineh Cooperatives Inc. is a 501(c)(3) nonprofit organization. 
+                    Jon D Colvin Foundation is a 501(c)(3) nonprofit organization. 
                     Your donation is tax-deductible to the extent allowed by law. 
                     You will receive a receipt for your records.
                   </p>
@@ -253,7 +253,7 @@ export default function DonatePage() {
               <div className="bg-white p-6 rounded-lg shadow-md">
                 <h3 className="text-xl font-semibold mb-4 text-brown-700">Planned Giving</h3>
                 <p className="text-gray-600 mb-4">
-                  Include Dineh Cooperatives in your estate planning to create a lasting legacy.
+                  Include Jon D Colvin Foundation in your estate planning to create a lasting legacy.
                 </p>
                 <a href="/contact" className="text-brown-600 hover:text-brown-700 font-semibold">
                   Learn about planned giving →
