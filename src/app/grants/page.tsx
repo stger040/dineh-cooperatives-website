@@ -28,7 +28,6 @@ interface GrantProgram {
 export default function GrantsPage() {
   const [activeTab, setActiveTab] = useState('programs')
   const [selectedGrant, setSelectedGrant] = useState<GrantProgram | null>(null)
-  const [showApplication, setShowApplication] = useState(false)
 
   const grantPrograms: GrantProgram[] = [
     {
@@ -203,7 +202,6 @@ export default function GrantsPage() {
 
   const handleGrantClick = (grant: GrantProgram) => {
     setSelectedGrant(grant)
-    setShowApplication(true)
     setActiveTab('apply')
   }
 
@@ -353,7 +351,6 @@ export default function GrantsPage() {
                         <button
                           onClick={() => {
                             setSelectedGrant(null)
-                            setShowApplication(false)
                             setActiveTab('programs')
                           }}
                           className="mr-4 p-2 text-gray-600 hover:text-brown-600 transition-colors"
@@ -558,7 +555,7 @@ export default function GrantsPage() {
                     </h2>
                     <div className="bg-white p-8 rounded-xl shadow-lg border max-w-2xl mx-auto">
                       <p className="text-gray-600 mb-6">
-                        Please select a grant program from the "Grant Programs" tab to begin your application.
+                        Please select a grant program from the &quot;Grant Programs&quot; tab to begin your application.
                       </p>
                       <button
                         onClick={() => setActiveTab('programs')}
