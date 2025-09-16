@@ -160,8 +160,8 @@ export default function ContactPage() {
                         </svg>
                         <div>
                           <p className="font-medium text-gray-800">Email</p>
-                          <p className="text-gray-600">info@dinehcooperatives.org</p>
-                          <p className="text-gray-600">grants@dinehcooperatives.org</p>
+                          <p className="text-gray-600">info@jdcfoundation.org</p>
+                          <p className="text-gray-600">grants@jdcfoundation.org</p>
                         </div>
                       </div>
                       <div className="flex items-start">
@@ -182,7 +182,7 @@ export default function ContactPage() {
                         <div>
                           <p className="font-medium text-gray-800">Address</p>
                           <p className="text-gray-600">
-                            Dineh Cooperatives Inc.<br />
+                            Jon D Colvin Foundation<br />
                             Navajo Nation<br />
                             Arizona, USA
                           </p>
@@ -240,7 +240,7 @@ export default function ContactPage() {
                 </div>
                 <h3 className="text-xl font-semibold mb-2 text-brown-700">Executive Director</h3>
                 <p className="text-gray-600 mb-2">Sarah Johnson</p>
-                <p className="text-sm text-gray-500">sarah@dinehcooperatives.org</p>
+                <p className="text-sm text-gray-500">sarah@jdcfoundation.org</p>
               </div>
               <div className="bg-white p-6 rounded-lg shadow-md text-center">
                 <div className="w-20 h-20 bg-brown-100 rounded-full flex items-center justify-center mx-auto mb-4">
@@ -250,7 +250,7 @@ export default function ContactPage() {
                 </div>
                 <h3 className="text-xl font-semibold mb-2 text-brown-700">Grants Manager</h3>
                 <p className="text-gray-600 mb-2">Michael Chen</p>
-                <p className="text-sm text-gray-500">grants@dinehcooperatives.org</p>
+                <p className="text-sm text-gray-500">grants@jdcfoundation.org</p>
               </div>
               <div className="bg-white p-6 rounded-lg shadow-md text-center">
                 <div className="w-20 h-20 bg-brown-100 rounded-full flex items-center justify-center mx-auto mb-4">
@@ -260,7 +260,7 @@ export default function ContactPage() {
                 </div>
                 <h3 className="text-xl font-semibold mb-2 text-brown-700">Program Coordinator</h3>
                 <p className="text-gray-600 mb-2">Maria Rodriguez</p>
-                <p className="text-sm text-gray-500">programs@dinehcooperatives.org</p>
+                <p className="text-sm text-gray-500">programs@jdcfoundation.org</p>
               </div>
             </div>
           </div>

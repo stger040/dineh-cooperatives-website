@@ -7,7 +7,7 @@ import Footer from "@/components/Footer";
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "Dineh Cooperatives Inc. - Supporting Navajo Communities",
+  title: "Jon D Colvin Foundation - Supporting Navajo Communities",
   description: "We support Navajo students, educators, and communities through programs that preserve cultural identity and expand opportunity.",
 };
 
